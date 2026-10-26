@@ -1,9 +1,7 @@
 ---
 seo:
   title: Write beautiful docs with Markdown
-  description: Ship fast, flexible, and SEO-optimized documentation with beautiful
-    design out of the box. Docus brings together the best of the Nuxt ecosystem.
-    Powered by Nuxt UI.
+  description: A Descendent.
 ---
 
 ::u-page-hero
@@ -31,7 +29,7 @@ Docus brings the best of the Nuxt ecosystem into one CLI.
   color: neutral
   icon: simple-icons-github
   size: xl
-  to: https://github.com/nuxt-content/docus
+  to: https://github.com/hqnation/docs
   variant: outline
   ---
   Star on GitHub
@@ -47,7 +45,7 @@ Shipped with many features
   ---
   icon: i-simple-icons-nuxt
   target: _blank
-  to: https://nuxt.com
+  to: https://hqnation.github.io
   ---
   #title
   Built with [Nuxt 4]{.text-primary}
